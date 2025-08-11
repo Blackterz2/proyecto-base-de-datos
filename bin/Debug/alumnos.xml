@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfAlumno xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Alumno>
+    <ID>1</ID>
+    <Nombre>Dimitri Mendeléiev</Nombre>
+    <Nacionalidad>RUSO</Nacionalidad>
+    <Universidad>INSTITUTO PEDAGÓGICO DE SAN PETERSBURGO</Universidad>
+    <MateriasAprobadas>
+      <string>Química, Física</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Idiomas</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Dmitri_Mendeléyev</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>2</ID>
+    <Nombre>Albert Einstein</Nombre>
+    <Nacionalidad>Aleman. Post. Suizo y Estadounidense</Nacionalidad>
+    <Universidad>Politécnico de Zúrich</Universidad>
+    <MateriasAprobadas>
+      <string>Física</string>
+      <string>matemáticas</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Idiomas y Biología</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Albert_Einstein</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>3</ID>
+    <Nombre>Isaac Newton</Nombre>
+    <Nacionalidad>Inglés</Nacionalidad>
+    <Universidad>Trinity College, Cambridge</Universidad>
+    <MateriasAprobadas>
+      <string>Matemáticas</string>
+      <string>Física</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Oratoria y Relaciones Personales</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Isaac_Newton</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>4</ID>
+    <Nombre>Nikola tesla</Nombre>
+    <Nacionalidad>Serbio (Imperio Austrohúngaro), luego estadounidense</Nacionalidad>
+    <Universidad>Politécnico de Graz (incompleto)</Universidad>
+    <MateriasAprobadas>
+      <string>Física</string>
+      <string>mecánica</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Finanzas y relaciones comerciales</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Nikolas_Tesla</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>5</ID>
+    <Nombre>Charles Darwin</Nombre>
+    <Nacionalidad>Británico</Nacionalidad>
+    <Universidad>Universidad de Cambridge</Universidad>
+    <MateriasAprobadas>
+      <string>Biología</string>
+      <string>Geologia</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Medicina (La abandono)</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Charles_Darwin</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>6</ID>
+    <Nombre>Marie Curie</Nombre>
+    <Nacionalidad>Polaca, post. Francesa</Nacionalidad>
+    <Universidad>Universidad de París</Universidad>
+    <MateriasAprobadas>
+      <string>Física</string>
+      <string>Química</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Frances (al inicio)</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Marie_Curie</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>7</ID>
+    <Nombre>Alan Turing</Nombre>
+    <Nacionalidad>Británico</Nacionalidad>
+    <Universidad>Universidad de Cambridge</Universidad>
+    <MateriasAprobadas>
+      <string>Matemáticas</string>
+      <string>Lógica</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Habilidades sociales</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Alan_Turing</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>8</ID>
+    <Nombre>Stephen Hawking</Nombre>
+    <Nacionalidad>Británico</Nacionalidad>
+    <Universidad>Oxford y Cambridge</Universidad>
+    <MateriasAprobadas>
+      <string>Física</string>
+      <string>Cosmologia</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Desarrollo de la ELA (Esclerosis Lateral Amiotrófica alrededor de los 21Años</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Stephen_Hawking</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>9</ID>
+    <Nombre>Richard Feynman</Nombre>
+    <Nacionalidad>Estadounidense</Nacionalidad>
+    <Universidad>MIT y Princeton</Universidad>
+    <MateriasAprobadas>
+      <string>Matemáticas</string>
+      <string>Ciencias</string>
+      <string>Electronica</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Escrtura Formal</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Richard_Feynman</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>10</ID>
+    <Nombre>Robert Oppenheimer</Nombre>
+    <Nacionalidad>Estadounidense</Nacionalidad>
+    <Universidad>Harvard y Gotinga</Universidad>
+    <MateriasAprobadas>
+      <string>Literatura</string>
+      <string>Filosofía y Química</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Trabajo práctico y relaciones políticas</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Robert_Oppenheimer</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>11</ID>
+    <Nombre>Carl Sagan</Nombre>
+    <Nacionalidad>Estadounidense</Nacionalidad>
+    <Universidad>Universidad de Chicago</Universidad>
+    <MateriasAprobadas>
+      <string>Ciencias</string>
+      <string>comunicación</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Matemáticas puras</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Carl_Sagan</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>12</ID>
+    <Nombre>Gregor Mendel</Nombre>
+    <Nacionalidad>Autriaco(Actual República Checa)</Nacionalidad>
+    <Universidad>Universidad de Viena</Universidad>
+    <MateriasAprobadas>
+      <string>Biología</string>
+      <string>estadística</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Examenes Estatales</string>
+      <string>Física</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Gregor_Mendel</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>13</ID>
+    <Nombre>Werner Heisenberg</Nombre>
+    <Nacionalidad>Aleman</Nacionalidad>
+    <Universidad>Universidad de Múnich</Universidad>
+    <MateriasAprobadas>
+      <string>Matemáticas avanzadas</string>
+      <string>Física</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Política</string>
+      <string>Diplomacia</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Werner_Heisenberg</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>14</ID>
+    <Nombre>Niels Bohr</Nombre>
+    <Nacionalidad>Danés</Nacionalidad>
+    <Universidad>Universidad de Copenhague</Universidad>
+    <MateriasAprobadas>
+      <string>Física</string>
+      <string>Pensamiento Abstracto</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Expresion oral y escrita</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Niels_Bohr</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>15</ID>
+    <Nombre>Enrico Fermi</Nombre>
+    <Nacionalidad>Italiano (naturalizado estadounidense)</Nacionalidad>
+    <Universidad>Universidad de Pisa</Universidad>
+    <MateriasAprobadas>
+      <string>Física experimental y teórica</string>
+      <string>Matemáticas</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Ética científica</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Enrico_Fermi</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>16</ID>
+    <Nombre>Georg Simon Ohm</Nombre>
+    <Nacionalidad>Alemán</Nacionalidad>
+    <Universidad>Universidad de Erlangen</Universidad>
+    <MateriasAprobadas>
+      <string>Electrofísica</string>
+      <string>Rigor experimental</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Reconocimiento</string>
+      <string>Condiciones laborales precarias</string>
+      <string>Rechazo Institucional</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Georg_Simon_Ohm</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>17</ID>
+    <Nombre>Benjamín Franklin</Nombre>
+    <Nacionalidad>Estadounidense</Nacionalidad>
+    <Universidad>No asistio formalmente(Autodidacta)</Universidad>
+    <MateriasAprobadas>
+      <string>Física</string>
+      <string>filosofía natural</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Matemáticas Formal</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Benjamín_Franklin</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+  <Alumno>
+    <ID>18</ID>
+    <Nombre>Galileo Galilei</Nombre>
+    <Nacionalidad>Italiano</Nacionalidad>
+    <Universidad>Universidad de Pisa</Universidad>
+    <MateriasAprobadas>
+      <string>Matemáticas</string>
+      <string>astronomía</string>
+    </MateriasAprobadas>
+    <MateriasNulas>
+      <string>Filosofía aristotélica (criticada por él)</string>
+    </MateriasNulas>
+    <RecursoImagenNombre>Galileo_Galilei</RecursoImagenNombre>
+    <CustomImagePath />
+  </Alumno>
+</ArrayOfAlumno>

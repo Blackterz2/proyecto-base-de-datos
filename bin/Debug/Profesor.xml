@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfProfesor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profesor>
+    <ID>1</ID>
+    <Nombre>Dimitri Mendeléiev</Nombre>
+    <Ocupacion>Químico</Ocupacion>
+    <ConocidoPor>Es conocido por haber creado una versión temprana de la Tabla Periódica de los Elementos.</ConocidoPor>
+    <DatoCurioso>
+      <string>Ideó la tabla periódica tras un sueño donde los elementos se organizaban por peso atómico.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Predicciones erradas de algunos elementos</string>
+    </ErrorVida>
+    <RecursoImagenNombre>dmitri_mendeléyev2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>2</ID>
+    <Nombre>Albert Einstein</Nombre>
+    <Ocupacion>Físico teórico, matemático, diplomático y profesor</Ocupacion>
+    <ConocidoPor>Teoría de la relatividad y efecto fotoeléctrico</ConocidoPor>
+    <DatoCurioso>
+      <string>No le gustaban las matemáticas. Al parecer, Einstein tenía dificultades para leer con fluidez y era considerado apático en la escuela. rechazó la oferta de ser presidente de Israel.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>rechazo a la naturaleza aleatoria del universo y su introducción de la constante cosmológica en la teoría de la relatividad general</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Albert_Einstein2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>3</ID>
+    <Nombre>Isaac Newton</Nombre>
+    <Ocupacion>Físico, Matemático, Inventor, Alquimista y Teólogo</Ocupacion>
+    <ConocidoPor> Fue responsable de elaborar muchos de los principios de la luz visible y las leyes del movimiento, y de contribuir al cálculo</ConocidoPor>
+    <DatoCurioso>
+      <string>Pasó años estudiando la Biblia y buscando códigos ocultos en ella.</string>
+      <string>Los relojes de sol eran un desafío intelectual para el joven Isaac, lo que demuestra su interés por el tiempo y la medición</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Consideró que la gravedad era una fuerza que actuaba a distancia entre objetos, sin necesidad de un medio para transmitirla. Einstein más tarde demostró que la gravedad se debe a la curvatura del espacio-tiempo.</string>
+      <string>Newton era un ferviente alquimista y creía en la posibilidad de transmutar los metales en oro</string>
+    </ErrorVida>
+    <RecursoImagenNombre>IsaacNewton2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>4</ID>
+    <Nombre>Nikola tesla</Nombre>
+    <Ocupacion>Físico, Matemático, Ingeniero Eléctrico y Mecánico</Ocupacion>
+    <ConocidoPor>Diseño del sistema de suministro de electricidad de corriente alterna, bobina de Tesla y el motor de inducción</ConocidoPor>
+    <DatoCurioso>
+      <string>Nació durante una tormenta eléctrica.</string>
+      <string>Tesla era extremadamente limpio y germofóbico, pero a la vez tenía un gran miedo a los médicos, incluso se negaba a buscar ayuda médica después de un accidente.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Pensó que el átomo no podía dividirse</string>
+      <string>Tesla no estaba de acuerdo con Einstein: Sostengo que el espacio no puede curvarse, por la sencilla razón de que no puede tener propiedades</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Nikolas_Tesla2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>5</ID>
+    <Nombre>Charles Darwin</Nombre>
+    <Ocupacion>Naturalista</Ocupacion>
+    <ConocidoPor>Teoría de la evolución por selección natural</ConocidoPor>
+    <DatoCurioso>
+      <string>Naturalista en el viaje: A pesar de no ser oficial, Darwin jugó un papel importante en la expedición, recopilando datos y observaciones que luego formaron parte de su teoría de la evolución</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Su teoría de la pangénesis, sobre la herencia de características adquiridas, fue refutada por la genética mendeliana. También se equivocó en su interpretación de la selección sexual en las aves, atribuyendo la coloración brillante de los machos a la preferencia de las hembras</string>
+      <string>Ignoró la genética por desconocimiento</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Charles_Darwin2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>6</ID>
+    <Nombre>Marie Curie</Nombre>
+    <Ocupacion>Física, Química y pionera en el estudio de la Radiactividad</Ocupacion>
+    <ConocidoPor>Investigaciones sobre la radiactividad y por el descubrimiento de los elementos radio y polonio</ConocidoPor>
+    <DatoCurioso>
+      <string>Fue la primera persona en ganar dos Premios Nobel en dos ciencias distintas.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Subestimación del peligro de la radiactividad. Por lo tanto, sus cuadernos y todos los estos documentos que toco son radiactivos. Agregando que sus resto también eran extremadamente radiactivos</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Marie_Curie2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>7</ID>
+    <Nombre>Alan Turing</Nombre>
+    <Ocupacion>Matemático, criptógrafo</Ocupacion>
+    <ConocidoPor>Su trabajo como matemático, lógico, criptógrafo, informático teórico, filósofo y biólogo teórico. Se le considera el padre de la informática y la inteligencia artificial</ConocidoPor>
+    <DatoCurioso>
+      <string>logró desbloquear los códigos secretos de los submarinos alemanes durante la Segunda Guerra Mundial</string>
+      <string>Turing desarrolló la máquina de Turing, un modelo teórico de computación que es la base de las computadoras modernas</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Fue un hombre que sufrió las consecuencias de la homofobia en el Reino Unido</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Alan_Turing2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>8</ID>
+    <Nombre>Stephen Hawking</Nombre>
+    <Ocupacion>Físico teórico, cosmólogo</Ocupacion>
+    <ConocidoPor>sus trabajos en cosmología y física teórica, especialmente por sus investigaciones sobre los agujeros negros y la radiación de Hawking</ConocidoPor>
+    <DatoCurioso>
+      <string>La biología no era su fuerte: Su padre esperaba que estudiara medicina, pero a Stephen no le gustaba la biología, la consideraba demasiado inexacta y descriptiva </string>
+      <string>Vivió más de 50 años con ELA, superando todas las expectativas médicas.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Inicialmente, Hawking sostuvo que la información dentro de un agujero negro se perdía para siempre. Sin embargo, investigaciones posteriores demostraron que esto no es así, y que la información se conserva en algún lugar, posiblemente en la radiación que emiten los agujeros negro</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Stephen_Hawking2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>9</ID>
+    <Nombre>Richard Feynman</Nombre>
+    <Ocupacion>Físico teórico</Ocupacion>
+    <ConocidoPor>Sus contribuciones a la electrodinámica cuántica, la formulación de los diagramas de Feynman y por su capacidad de comunicación científica</ConocidoPor>
+    <DatoCurioso>
+      <string>Era muy bueno tocando el bongó. No era raro escucharlo de noche, en medio del desierto, haciendo retumbar el instrumento, mientras se armaba la bomba atómica, en el laboratorio cercano</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Minimizar riesgos en el accidente del Challenger: La opinión de Feynman, aunque basada en evidencia, fue considerada como una crítica destructiva por algunos miembros del equipo y por la NASA.</string>
+      <string>Su honesta opinión, aunque fundamental para entender la causa de la tragedia y evitar futuros accidentes, no fue bien recibida en un entorno donde la seguridad y la confianza en la tecnología estaban en juego</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Richard_Feynman2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>10</ID>
+    <Nombre>Robert Oppenheimer</Nombre>
+    <Ocupacion>físico teórico</Ocupacion>
+    <ConocidoPor>Dirigir el Proyecto Manhattan, que desarrolló la primera bomba atómica durante la Segunda Guerra Mundial.
+Llamado PADRE DE LA BOMBA ATOMICA</ConocidoPor>
+    <DatoCurioso>
+      <string>fue profundamente influenciado por el Bhagavad Gita, un texto sagrado del hinduismo. En particular, una cita del Gita resonó con él mientras observaba la primera detonación de una bomba atómica: 'Ahora me he convertido en la Muerte, el destructor de mundos' </string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Oppenheimer fue un defensor de las libertades civiles y se acercó a la Unión Soviética en la década de 1930, lo que le atrajo la atención del FBI y lo colocó en una lista de 'personas susceptibles de ser retenidas'</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Oppenheimer2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>11</ID>
+    <Nombre>Carl Sagan</Nombre>
+    <Ocupacion>Astrónomo, divulgador científico</Ocupacion>
+    <ConocidoPor>Promoción de la ciencia, astrobiología</ConocidoPor>
+    <DatoCurioso>
+      <string>Su serie Cosmos fue vista por más de 500 millones de personas en 60 países.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Excesiva simplificación según colegas</string>
+    </ErrorVida>
+    <RecursoImagenNombre>carl_sagan2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>12</ID>
+    <Nombre>Gregor Mendel</Nombre>
+    <Ocupacion>Monje y botánico</Ocupacion>
+    <ConocidoPor>Fundador de la genética moderna</ConocidoPor>
+    <DatoCurioso>
+      <string>Cultivaba y cruzaba guisantes en secreto dentro del monasterio.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Poca difusión de su trabajo</string>
+    </ErrorVida>
+    <RecursoImagenNombre>gregor_mendel2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>13</ID>
+    <Nombre>Werner Heisenberg</Nombre>
+    <Ocupacion>Físico</Ocupacion>
+    <ConocidoPor>Principio de incertidumbre</ConocidoPor>
+    <DatoCurioso>
+      <string>Fue interrogado por la CIA bajo el programa "Alsos" durante la Segunda Guerra Mundial</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Participación en el programa nuclear nazi (ambigua)</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Werner_Heisenberg2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>14</ID>
+    <Nombre>Niels Bohr</Nombre>
+    <Ocupacion>Físico</Ocupacion>
+    <ConocidoPor>Modelo atómico y teoría cuántica</ConocidoPor>
+    <DatoCurioso>
+      <string>Ocultó científicos judíos en su laboratorio durante el nazismo.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Choques filosóficos con Einstein</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Niels_Bohr2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>15</ID>
+    <Nombre>Enrico Fermi</Nombre>
+    <Ocupacion>Físico</Ocupacion>
+    <ConocidoPor>Primer reactor nuclear</ConocidoPor>
+    <DatoCurioso>
+      <string>Calculaba explosiones nucleares estimando el movimiento de papeles al viento.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Participación en el desarrollo de armas nucleares</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Enrico_Fermi2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+  <Profesor>
+    <ID>16</ID>
+    <Nombre>Georg Simon Ohm</Nombre>
+    <Ocupacion>Físico y matemático</Ocupacion>
+    <ConocidoPor>Creador de la Ley de Ohm</ConocidoPor>
+    <DatoCurioso>
+      <string>Su trabajo fue tan menospreciado que renunció a su cátedra por frustración.</string>
+    </DatoCurioso>
+    <ErrorVida>
+      <string>Publicó en un medio poco conocido y fue ignorado por años</string>
+      <string>Ohm eligió publicar su teoría en una obra densa, matemática y difícil de leer incluso para físicos de la época, en lugar de artículos accesibles o demostraciones más prácticas.</string>
+    </ErrorVida>
+    <RecursoImagenNombre>Georg_Ohm2</RecursoImagenNombre>
+    <CustomImagePath />
+  </Profesor>
+</ArrayOfProfesor>

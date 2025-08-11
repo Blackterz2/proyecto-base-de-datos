@@ -1,0 +1,19 @@
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\bin\Debug\base de datos.exe
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\bin\Debug\base de datos.pdb
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\bin\Debug\base de datos.xml
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\bin\Debug\Interop.WMPLib.dll
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\Interop.WMPLib.dll
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\AxInterop.WMPLib.dll
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\base de datos.vbproj.ResolveComReference.cache
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\Juego.AddAlumno.resources
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\Juego.Form1.resources
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\Juego.Base_de_Datos.resources
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\Juego.FormListado.resources
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\Juego.Inf_Profesores.resources
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\Juego.Resources.resources
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\base de datos.vbproj.GenerateResource.Cache
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\base de datos.exe
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\base de datos.xml
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\obj\x86\Debug\base de datos.pdb
+C:\Users\BLACKTERZ\Documents\prueba base de datos\base de datos\base de datos\bin\Debug\ImagenesUsuarios\Placeholder.txt.txt
